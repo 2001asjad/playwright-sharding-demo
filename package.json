@@ -1,0 +1,15 @@
+{
+  "name": "playwright-sharding-demo",
+  "version": "1.0.0",
+  "description": "Measure Playwright sharding: 1, 2 and 4 shards on an uneven suite",
+  "scripts": {
+    "test": "playwright test",
+    "bench": "node scripts/bench.mjs"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "1.63.0"
+  },
+  "private": true
+}
